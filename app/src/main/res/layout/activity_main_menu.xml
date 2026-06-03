@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="18dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="18dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:background="@drawable/bg_card"
+                    android:gravity="center"
+                    android:text="☰"
+                    android:textColor="@color/text_primary"
+                    android:textSize="22sp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvGreeting"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Selamat datang, Ustadz"
+                        android:textColor="@color/text_primary"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:text="Semoga hafalan santri makin terpantau"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:background="@drawable/bg_avatar_circle"
+                    android:gravity="center"
+                    android:text="👤"
+                    android:textSize="22sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/bg_card"
+                android:elevation="1dp"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Ringkasan Hari Ini"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal"
+                    android:weightSum="4">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="96dp"
+                        android:layout_marginEnd="6dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_stat_green"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="8dp">
+
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="👥" android:textSize="22sp" />
+                        <TextView android:id="@+id/tvTotalSantri" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="0" android:textColor="@color/success_green" android:textSize="20sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="Santri" android:textColor="@color/text_secondary" android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="96dp"
+                        android:layout_marginEnd="6dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_stat_blue"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="8dp">
+
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📖" android:textSize="22sp" />
+                        <TextView android:id="@+id/tvTotalHafalan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="0" android:textColor="#2563EB" android:textSize="20sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="Hafalan" android:textColor="@color/text_secondary" android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="96dp"
+                        android:layout_marginEnd="6dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_stat_orange"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="8dp">
+
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🗓" android:textSize="22sp" />
+                        <TextView android:id="@+id/tvSetoranHariIni" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="0" android:textColor="@color/warning_orange" android:textSize="20sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="Hari Ini" android:textColor="@color/text_secondary" android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="96dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_stat_purple"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="8dp">
+
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔁" android:textSize="22sp" />
+                        <TextView android:id="@+id/tvTotalMurojaah" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="0" android:textColor="@color/purple_500" android:textSize="20sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="Murajaah" android:textColor="@color/text_secondary" android:textSize="10sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="Menu Utama"
+                android:textColor="@color/text_primary"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:weightSum="2">
+                    <LinearLayout android:id="@+id/btnProfil" style="@style/MenuCardModern" android:layout_weight="1">
+                        <TextView style="@style/MenuIconText" android:background="@drawable/bg_menu_icon_green" android:text="👤" />
+                        <TextView style="@style/MenuTitleText" android:text="Profil" />
+                        <TextView style="@style/MenuDescText" android:text="Lihat dan edit akun" />
+                    </LinearLayout>
+                    <Space android:layout_width="10dp" android:layout_height="1dp" />
+                    <LinearLayout android:id="@+id/btnDataSantri" style="@style/MenuCardModern" android:layout_weight="1">
+                        <TextView style="@style/MenuIconText" android:background="@drawable/bg_menu_icon_blue" android:text="👥" />
+                        <TextView style="@style/MenuTitleText" android:text="Data Santri" />
+                        <TextView style="@style/MenuDescText" android:text="Kelola data santri" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal" android:weightSum="2">
+                    <LinearLayout android:id="@+id/btnInputHafalan" style="@style/MenuCardModern" android:layout_weight="1">
+                        <TextView style="@style/MenuIconText" android:background="@drawable/bg_menu_icon_green" android:text="➕" />
+                        <TextView style="@style/MenuTitleText" android:text="Input Hafalan" />
+                        <TextView style="@style/MenuDescText" android:text="Catat setoran baru" />
+                    </LinearLayout>
+                    <Space android:layout_width="10dp" android:layout_height="1dp" />
+                    <LinearLayout android:id="@+id/btnMurojaah" style="@style/MenuCardModern" android:layout_weight="1">
+                        <TextView style="@style/MenuIconText" android:background="@drawable/bg_menu_icon_purple" android:text="🔁" />
+                        <TextView style="@style/MenuTitleText" android:text="Input Murajaah" />
+                        <TextView style="@style/MenuDescText" android:text="Catat pengulangan" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal" android:weightSum="2">
+                    <LinearLayout android:id="@+id/btnRiwayat" style="@style/MenuCardModern" android:layout_weight="1">
+                        <TextView style="@style/MenuIconText" android:background="@drawable/bg_menu_icon_blue" android:text="🕘" />
+                        <TextView style="@style/MenuTitleText" android:text="Riwayat Hafalan" />
+                        <TextView style="@style/MenuDescText" android:text="Lihat data setoran" />
+                    </LinearLayout>
+                    <Space android:layout_width="10dp" android:layout_height="1dp" />
+                    <LinearLayout android:id="@+id/btnGrafik" style="@style/MenuCardModern" android:layout_weight="1">
+                        <TextView style="@style/MenuIconText" android:background="@drawable/bg_menu_icon_green" android:text="📊" />
+                        <TextView style="@style/MenuTitleText" android:text="Grafik Hafalan" />
+                        <TextView style="@style/MenuDescText" android:text="Pantau perkembangan" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal" android:weightSum="2">
+                    <LinearLayout android:id="@+id/btnNotifikasi" style="@style/MenuCardModern" android:layout_weight="1">
+                        <TextView style="@style/MenuIconText" android:background="@drawable/bg_menu_icon_purple" android:text="🔔" />
+                        <TextView style="@style/MenuTitleText" android:text="Notifikasi" />
+                        <TextView style="@style/MenuDescText" android:text="Pengingat setoran" />
+                    </LinearLayout>
+                    <Space android:layout_width="10dp" android:layout_height="1dp" />
+                    <LinearLayout android:id="@+id/btnLogout" style="@style/MenuCardModern" android:layout_weight="1">
+                        <TextView style="@style/MenuIconText" android:background="@drawable/bg_menu_icon_red" android:text="↩" />
+                        <TextView style="@style/MenuTitleText" android:text="Logout" />
+                        <TextView style="@style/MenuDescText" android:text="Keluar dari aplikasi" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Aktivitas Terbaru"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvAktivitasTerbaru"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Belum ada aktivitas terbaru. Tambahkan data santri dan setoran hafalan terlebih dahulu."
+                    android:textColor="@color/text_secondary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:background="@drawable/bg_bottom_nav"
+        android:elevation="8dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:weightSum="4">
+
+        <LinearLayout android:id="@+id/navDashboard" style="@style/BottomNavItem">
+            <TextView style="@style/BottomNavIcon" android:text="⌂" android:textColor="@color/colorPrimary" />
+            <TextView style="@style/BottomNavLabel" android:text="Dashboard" android:textColor="@color/colorPrimary" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/navSantri" style="@style/BottomNavItem">
+            <TextView style="@style/BottomNavIcon" android:text="👥" />
+            <TextView style="@style/BottomNavLabel" android:text="Santri" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/navInput" style="@style/BottomNavItem">
+            <TextView style="@style/BottomNavIcon" android:text="＋" />
+            <TextView style="@style/BottomNavLabel" android:text="Input" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/navGrafik" style="@style/BottomNavItem">
+            <TextView style="@style/BottomNavIcon" android:text="▥" />
+            <TextView style="@style/BottomNavLabel" android:text="Grafik" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

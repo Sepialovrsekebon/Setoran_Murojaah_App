@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Setoran Murojaah App</string>
+    <string name="setoran">setoran</string>
+    <string name="murojaah_arab">مراجعة</string>
+    <string name="nama">Nama</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="password_confirm">Confirm Password</string>
+    <string name="login">Login</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="register_here">Don\'t have account! Register here!</string>
+    <string name="already_a_member_login">Already a member? Login</string>
+    <string name="skip_register">Don\'t want to register, skip here!</string>
+    <!--    Detail Surat -->
+    <string name="surat_ke">Surat ke </string>
+    <string name="satu">1</string>
+    <string name="al_fatihah_arab">ٱلْفَاتِحَةِ</string>
+    <string name="al_fatihah_ayat">7</string>
+    <string name="ayat">Ayat</string>
+    <!--    To toggle the open, close button of the navigation drawer -->
+    <string name="nav_open">Open</string>
+    <string name="nav_close">Close</string>
+    <!--Permission String-->
+    <string name="dialog_permission_title">Grant Permissions</string>
+    <string name="dialog_permission_message">This app needs permission to use this feature. You can grant them in app settings.</string>
+    <string name="go_to_settings">GOTO SETTINGS</string>
+    <!--    Change Image Profile-->
+    <string name="lbl_set_profile_photo">Set profile image</string>
+    <string name="lbl_take_camera_picture">Take a picture</string>
+    <string name="lbl_choose_from_gallery">Choose from gallery</string>
+    <string name="toast_image_intent_null">Image picker option is missing!</string>
+<!--    Hadist-->
+    <string name="bacalah_al_quran">\"Bacalah Al Qur\'an! Sesungguhnya Al Qur\'an akan datang pada Hari Kiamat untuk memberi Syafaat para pembacanya.\"</string>
+</resources>

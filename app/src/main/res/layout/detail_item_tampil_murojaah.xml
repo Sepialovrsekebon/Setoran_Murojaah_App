@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/laoyutDetail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="5dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/numberTextView1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:text="1."
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@+id/laoyutDetail"
+            app:layout_constraintBottom_toBottomOf="@+id/surat"
+            app:layout_constraintTop_toTopOf="@id/laoyutDetail"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tanggal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="25dp"
+            android:text="Tanggal :"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@+id/numberTextView1"
+            app:layout_constraintTop_toTopOf="@+id/laoyutDetail" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tanggalMasehi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="25dp"
+            android:layout_marginTop="5dp"
+            android:text="27 Januari 2016 M"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@+id/numberTextView1"
+            app:layout_constraintTop_toBottomOf="@+id/tanggal" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tanggalHijriyah"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="25dp"
+            android:layout_marginTop="5dp"
+            android:text="17"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@+id/numberTextView1"
+            app:layout_constraintTop_toBottomOf="@+id/tanggalMasehi" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/bulanHijriyah"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:layout_marginTop="5dp"
+            android:text="رَبِيع ٱلْآخِر"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintStart_toEndOf="@+id/tanggalHijriyah"
+            app:layout_constraintTop_toBottomOf="@+id/tanggalMasehi" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tahunHijriyah"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:layout_marginTop="5dp"
+            android:text="1437 H"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintStart_toEndOf="@+id/bulanHijriyah"
+            app:layout_constraintTop_toBottomOf="@+id/tanggalMasehi" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tipeMurojaah"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="35dp"
+            android:text="Tipe Murojaah :"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/laoyutDetail" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/murojaah"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="35dp"
+            android:layout_marginTop="5dp"
+            android:text="Murojaah"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@id/tipeMurojaah"
+            app:layout_constraintTop_toBottomOf="@+id/tipeMurojaah" />
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/namaSurat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="25dp"
+            android:layout_marginTop="10dp"
+            android:text="Surat :"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@+id/numberTextView1"
+            app:layout_constraintTop_toBottomOf="@+id/tanggalHijriyah" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/surat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="25dp"
+            android:layout_marginTop="5dp"
+            android:text="ٱلْفَاتِحَة"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            app:layout_constraintStart_toStartOf="@+id/numberTextView1"
+            app:layout_constraintTop_toBottomOf="@+id/namaSurat" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/ayat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="35dp"
+            android:layout_marginTop="10dp"
+            android:text="Ayat :"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@id/tipeMurojaah"
+            app:layout_constraintTop_toBottomOf="@+id/tanggalHijriyah" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/nomorAyat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="35dp"
+            android:text="Ayat 1 - 7"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@+id/ayat"
+            app:layout_constraintTop_toBottomOf="@+id/ayat" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

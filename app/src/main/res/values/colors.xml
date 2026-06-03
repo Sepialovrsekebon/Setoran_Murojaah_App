@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="purple_200">#7C4DFF</color>
+    <color name="soft_purple">#A78BFA</color>
+    <color name="purple_500">#7C4DFF</color>
+    <color name="purple_700">#5B21B6</color>
+    <color name="teal_200">#009688</color>
+    <color name="teal_700">#00695C</color>
+    <color name="black">#111827</color>
+    <color name="white">#FFFFFF</color>
+    <color name="splash_screen_bg">#009688</color>
+    <color name="colorPrimary">#009688</color>
+    <color name="colorPrimaryDark">#00695C</color>
+    <color name="solidCircle">#AAFFFFFF</color>
+    <color name="gradEnd">#00695C</color>
+    <color name="gradStart">#009688</color>
+    <color name="colorView">#E5E7EB</color>
+    <color name="colorRed">#DC2626</color>
+    <color name="album_title">#4B5563</color>
+
+    <color name="app_background">#F8FAFC</color>
+    <color name="app_surface">#FFFFFF</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="success_green">#16A34A</color>
+    <color name="warning_orange">#F59E0B</color>
+    <color name="soft_green">#E0F2F1</color>
+    <color name="soft_blue">#E0F2FE</color>
+    <color name="soft_orange">#FEF3C7</color>
+    <color name="soft_purple_bg">#EDE9FE</color>
+    <color name="mtrl_textinput_default_box_stroke_color" tools:override="true">#009688</color>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_app">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Data Santri" android:textColor="@color/text_primary" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Tambah dan kelola data santri" android:textColor="@color/text_secondary" android:textSize="14sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="@drawable/bg_card" android:orientation="vertical" android:padding="16dp">
+            <EditText android:id="@+id/etNamaSantri" android:layout_width="match_parent" android:layout_height="52dp" android:background="@drawable/bg_input" android:hint="Nama santri" android:inputType="textPersonName" />
+            <EditText android:id="@+id/etNis" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:hint="NIS" android:inputType="text" />
+            <Spinner android:id="@+id/spJenisKelamin" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="10dp" android:background="@drawable/bg_input" />
+            <EditText android:id="@+id/etAlamat" android:layout_width="match_parent" android:layout_height="80dp" android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:gravity="top" android:hint="Alamat" android:inputType="textMultiLine" />
+            <Button android:id="@+id/btnSimpanSantri" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="14dp" android:background="@drawable/bg_primary_button" android:text="Simpan Santri" android:textAllCaps="false" android:textColor="@color/white" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/containerSantri" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>
